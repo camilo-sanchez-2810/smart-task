@@ -81,6 +81,11 @@ public abstract class Tarea {
 		this.prioridad = prioridad;
 	}
 	
+	/**
+	 * Marca la tarea como completada.
+	 * 
+	 * @throws IllegalStateException si la tarea ya está completada
+	 */
 	public void completarTarea( ) {
 		if (this.estado) {
 			throw new IllegalStateException("Tarea ya completada :)");
@@ -88,6 +93,11 @@ public abstract class Tarea {
 		this.estado = true;
 	}
 	
+	/**
+	 * Obtiene la duración estimada de la tarea en días.
+	 * 
+	 * @return la duración en días
+	 */
 	public abstract int obtenerDuracion();
 	
 	@Override
